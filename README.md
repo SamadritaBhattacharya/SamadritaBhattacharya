@@ -48,7 +48,7 @@ class Samadrita:
 
 ---
 
-## 💼 Experience
+<!-- ## 💼 Experience
 
 **Software Engineer Intern, 021Trade** · May 2025 – Nov 2025 · Navi Mumbai
 - Built the Basket Orders module (Excel bulk import/export, validation, dynamic state), serving 500 users.
@@ -57,7 +57,7 @@ class Samadrita:
 **Fullstack Developer Intern, Rad Media Solutions** · Mar 2025 – May 2025 · Remote
 - Shipped responsive React and Next.js sites from Figma designs, with reusable components across all delivered pages.
 
----
+--- -->
 
 ## 🛠️ Tech Stack
 

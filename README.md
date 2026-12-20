@@ -17,7 +17,7 @@
 
 ## 👩‍💻 About
 
-I build agentic AI systems and full-stack products that cut hours of manual work down to minutes. 2026 CS graduate (B.Tech CSIT, UEM Kolkata, **CGPA 9.35**, ranked 1st in department), based in Kolkata.
+I build agentic AI systems and full-stack products that cut hours of manual work down to minutes. CS graduate.
 
 **Open to AI Engineer and SDE roles, intern or full-time.** Ready to relocate to Bengaluru and join immediately.
 
